@@ -37,6 +37,18 @@ export default function About() {
         </a>
       </section>
 
+      <video
+        className="about-video"
+        src="/jambo-promo.mp4"
+        poster="/jambo-promo-poster.jpg"
+        width={1920}
+        height={1080}
+        controls
+        playsInline
+        preload="metadata"
+        aria-label="jambo promo video"
+      />
+
       <nav className="about-nav" aria-label="On this page">
         <a href="#play">Play</a>
         <a href="#ai">Bring your AI</a>
